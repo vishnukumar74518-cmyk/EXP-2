@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Vishnu Kumar V | **Reg. No.:** | 26017231 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |25-11-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
